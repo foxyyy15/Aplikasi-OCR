@@ -17,6 +17,6 @@ hingga model mampu mengenali pola angka dan huruf. Hasil dari tahap ini adalah m
 Model OCR yang digunakan pada aplikasi merupakan model CNN hasil training tersebut. Model ini telah “belajar” dari dataset
 sehingga dapat melakukan klasifikasi karakter 0–9 dan A–Z berdasarkan probabilitas tiap kelas.
 
-3.Predict (Inferensi/Pengenalan Karakter)
+3. Predict (Inferensi/Pengenalan Karakter)
 Pada tahap ini, citra input diproses (grayscale, resize, normalisasi), kemudian dimasukkan ke model OCR. Model menghasilkan probabilitas tiap kelas, 
 dan sistem memilih karakter dengan nilai probabilitas tertinggi sebagai hasil prediksi. Hasilnya ditampilkan bersama grafik distribusi probabilitas.
